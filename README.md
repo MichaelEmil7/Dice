@@ -1,31 +1,68 @@
-![App Brewery Banner](https://github.com/londonappbrewery/Images/blob/master/AppBreweryBanner.png)
+# Dice 
 
+A simple **Flutter dice-rolling app** inspired by *The App Brewery’s* introductory Flutter course.  
+This project demonstrates basic Flutter concepts such as **state management** and **UI interaction**.
 
-# Dicee 🎲
+---
 
-## Our Goal
+##  Project Overview
 
-The objective of this tutorial is to introduce you to the core programming concepts that will form the foundation of most of the apps you’ll build in the future. This app will teach you how to make apps with functionality using setState() inside Stateful Flutter widgets.
+Dicee is a beginner-friendly Flutter application that lets the user roll digital dice by tapping on buttons. It introduces key Flutter concepts like:
 
+- Stateless vs Stateful widgets  
+- Updating UI with `setState()`  
+- Handling user interactions  
+- Asset image usage
 
-## What you will create
+This app is ideal for developers new to Flutter who want a hands-on example of interactive widget behavior. :contentReference[oaicite:2]{index=2}
 
-We’re going to make a Las Vegas dice app. You can make the die roll at the press of a button. With this app in your pocket, you’ll be able to settle any score on the go!
+---
+
+##  Features
+
+- Tap to roll dice  
+- Randomized dice outcomes  
+- Simple, clear UI layout  
+- Perfect Flutter beginner practice
+
+---
+
+##  Built With
+
+This project uses:
+
+- **Flutter SDK**  
+- **Dart language**  
+- Flutter widgets including `StatefulWidget` and `setState()`  
+- Asset images for dice graphics
+
+---
+
+## App Demo
 
 ![Finished App](https://github.com/londonappbrewery/Images/blob/master/dicee-demo.gif)
 
-## What you will learn
+---
 
-- How to use Flutter stateless widgets to design the user interface.
-- How to use Flutter stateful widgets to update the user interface.
-- How to change the properties of various widgets.
-- How to use onPressed listeners to detect when buttons are pressed.
-- How to use setState to mark the widget tree as dirty and requiring update on the next render.
-- How to use Expanded to make widgets adapt to screen dimensions.
-- Understand and use string interpolation.
-- Learn about basic dart programming concepts such as data types and functions.
-- Code and use gesture controls.
+##  Getting Started
 
->This is a companion project to The App Brewery's Complete Flutter Development Bootcamp, check out the full course at [www.appbrewery.co](https://www.appbrewery.co/)
+### Prerequisites
 
-![End Banner](https://github.com/londonappbrewery/Images/blob/master/readme-end-banner.png)
+Ensure you have:
+
+- Flutter installed on your machine  
+- An editor like Android Studio, VS Code, or IntelliJ  
+- A connected physical device or emulator  
+
+Installation instructions for Flutter:  
+https://docs.flutter.dev/get-started/install
+
+---
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/MichaelEmil7/Dice.git
+
+
